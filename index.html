@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>M. Srividhyakumari | Portfolio</title>
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+
+      background: purple; /* Full website purple */
+
+      color: white;
+
+      scroll-behavior: smooth;
+
+    }
+
+    /* Navigation bar */
+
+    nav {
+
+      background: #222;
+
+      padding: 15px;
+
+      position: fixed;
+
+      width: 100%;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    nav ul {
+
+      list-style: none;
+
+      display: flex;
+
+      justify-content: center;
+
+      margin: 0;
+
+      padding: 0;
+
+    }
+
+    nav ul li {
+
+      margin: 0 15px;
+
+    }
+
+    nav ul li a {
+
+      text-decoration: none;
+
+      color: white;
+
+      font-weight: bold;
+
+    }
+
+    nav ul li a:hover,
+
+    nav ul li a.active {
+
+      color: lightgreen;
+
+    }
+
+    /* Sections */
+
+    section {
+
+      padding: 100px 20px;
+
+      min-height: 100vh;
+
+      text-align: center;
+
+    }
+
+    /* Container cards */
+
+    .container {
+
+      background: white;
+
+      color: black;
+
+      border-radius: 15px;
+
+      padding: 40px;
+
+      max-width: 900px;
+
+      margin: auto;
+
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+    }
+
+    /* Profile image */
+
+    .profile-img {
+
+      width: 150px;
+
+      height: 150px;
+
+      border-radius: 50%;
+
+      border: 3px solid white;
+
+      margin: 20px 0;
+
+    }
+
+    /* Button style */
+
+    button {
+
+      background: lightgreen;
+
+      color: black;
+
+      padding: 10px 20px;
+
+      border: none;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      font-size: 16px;
+
+      margin-top: 20px;
+
+    }
+
+    button:hover {
+
+      background: yellow;
+
+    }
+
+    /* Social links */
+
+    .social-links a {
+
+      margin: 0 10px;
+
+      text-decoration: none;
+
+      color: white;
+
+      font-size: 20px;
+
+      font-weight: bold;
+
+    }
+
+    .social-links a:hover {
+
+      color: lightgreen;
+
+    }
+
+    /* Skills style */
+
+    .skill {
+
+      background: rgba(0, 0, 0, 0.1);
+
+      margin: 10px auto;
+
+      width: 80%;
+
+      border-radius: 10px;
+
+      text-align: left;
+
+      padding: 10px;
+
+    }
+
+    .skill span {
+
+      display: block;
+
+      height: 20px;
+
+      background: lightgreen;
+
+      border-radius: 5px;
+
+    }
+
+    /* Contact form */
+
+    form {
+
+      max-width: 400px;
+
+      margin: auto;
+
+      display: flex;
+
+      flex-direction: column;
+
+    }
+
+    form input, form textarea {
+
+      margin: 8px 0;
+
+      padding: 10px;
+
+      border: none;
+
+      border-radius: 5px;
+
+    }
+
+    form button {
+
+      background: lightgreen;
+
+      color: black;
+
+      font-weight: bold;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navigation -->
+
+  <nav>
+
+    <ul>
+
+      <li><a href="#home" class="active">Home</a></li>
+
+      <li><a href="#about">About</a></li>
+
+      <li><a href="#skills">Skills</a></li>
+
+      <li><a href="#projects">Projects</a></li>
+
+      <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+  </nav>
+
+  <!-- Sections -->
+
+  <section id="home">
+
+    <div class="container">
+
+      <h1>Welcome to My Portfolio</h1>
+
+      <img src="your-photo.jpg" alt="Profile Photo" class="profile-img">
+
+      <p>Hello! I am <b>M. Srividhyakumari</b></p>
+
+      <p>BCA Student at Arcot Sri Mahaalakshmi Women’s College</p>
+
+      <button onclick="showMessage()">Click Me</button>
+
+      <p id="msg"></p>
+
+      <div class="social-links">
+
+        <a href="https://www.linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+
+        <a href="https://github.com/yourprofile" target="_blank">GitHub</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="about">
+
+    <div class="container">
+
+      <h1>About Me</h1>
+
+      <p>I am a passionate BCA student who loves web development and programming.</p>
+
+      <p>💡 My interests: Web designing, coding, and problem solving.</p>
+
+      <p>🎯 My goal: To become a skilled software developer.</p>
+
+      <p>🌱 Hobbies: Reading books, exploring new tech, listening to music.</p>
+
+    </div>
+
+  </section>
+
+  <section id="skills">
+
+    <div class="container">
+
+      <h1>My Skills</h1>
+
+      <div class="skill">HTML <span style="width: 90%"></span></div>
+
+      <div class="skill">CSS <span style="width: 85%"></span></div>
+
+      <div class="skill">JavaScript <span style="width: 70%"></span></div>
+
+      <div class="skill">Python <span style="width: 75%"></span></div>
+
+    </div>
+
+  </section>
+
+  <section id="projects">
+
+    <div class="container">
+
+      <h1>My Projects</h1>
+
+      <p>📌 <b>Portfolio Website</b> – A personal website to showcase my profile.</p>
+
+      <p>📌 <b>Student Management System</b> – A mini project using Python.</p>
+
+      <p>📌 <b>Simple Calculator</b> – Built with HTML, CSS, and JavaScript.</p>
+
+    </div>
+
+  </section>
+
+  <section id="contact">
+
+    <div class="container">
+
+      <h1>Contact Me</h1>
+
+      <p>Email: yourmail@gmail.com</p>
+
+      <p>Phone: 9876543210</p>
+
+      <p>📍 Location: Arcot, Tamil Nadu, India</p>
+
+      
+
+      <form>
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea rows="4" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- JavaScript -->
+
+  <script>
+
+    // Highlight active link while scrolling
+
+    const sections = document.querySelectorAll("section");
+
+    const navLinks = document.querySelectorAll("nav ul li a");
+
+    window.onscroll = () => {
+
+      let current = "";
+
+      sections.forEach(section => {
+
+        const sectionTop = section.offsetTop - 100;
+
+        if (pageYOffset >= sectionTop) {
+
+          current = section.getAttribute("id");
+
+        }
+
+      });
+
+      navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+
+          link.classList.add("active");
+
+        }
+
+      });
+
+    };
+
+    // Button click function
+
+    function showMessage() {
+
+      document.getElementById("msg").innerText = "Thank you for visiting my portfolio!";
+
+    }
+
+  </script>
+
+</body>
+
+</html>
